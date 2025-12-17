@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cyber Toolkit X</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🛡️ Cyber Toolkit X</h1>
+  <button onclick="toggleDark()">🌙</button>
+</header>
+
+<nav>
+  <button onclick="show('security')">Security</button>
+  <button onclick="show('analytics')">Analytics</button>
+  <button onclick="show('tools')">Tools</button>
+  <button onclick="show('osint')">OSINT</button>
+  <button onclick="show('hacker')">Hacker Mode</button>
+</nav>
+
+<!-- SECURITY -->
+<div id="security" class="tab">
+  <h2>Password Strength</h2>
+  <input id="password" type="password">
+  <p id="passResult"></p>
+
+  <h2>Password Generator</h2>
+  <button onclick="genPass()">Generate</button>
+  <p id="genpass"></p>
+
+  <h2>Phishing Simulator</h2>
+  <button onclick="phish(true)">Click Fake</button>
+  <button onclick="phish(false)">Ignore</button>
+  <p id="phishResult"></p>
+
+  <h2>2FA Education</h2>
+  <button onclick="show2FA()">Explain</button>
+  <p id="twofa"></p>
+
+  <h2>Security Tips</h2>
+  <button onclick="securityTips()">Generate</button>
+  <p id="tips"></p>
+</div>
+
+<!-- ANALYTICS -->
+<div id="analytics" class="tab hidden">
+  <h2>Instagram Engagement</h2>
+  <input id="followers" placeholder="Followers">
+  <input id="likes" placeholder="Likes">
+  <button onclick="calcEngagement()">Calculate</button>
+  <p id="engagement"></p>
+</div>
+
+<!-- TOOLS -->
+<div id="tools" class="tab hidden">
+  <h2>Privacy Score</h2>
+  <input id="apps" placeholder="Apps connected">
+  <button onclick="privacy()">Calculate</button>
+  <p id="privacy"></p>
+
+  <h2>Bug Bounty Report</h2>
+  <input id="vuln" placeholder="Vulnerability name">
+  <button onclick="generateReport()">Generate</button>
+  <pre id="report"></pre>
+</div>
+
+<!-- OSINT -->
+<div id="osint" class="tab hidden">
+  <h2>🕵️ Real OSINT Toolkit</h2>
+
+  <input id="osintUser" placeholder="Username">
+  <button onclick="userOSINT()">Username OSINT</button>
+
+  <input id="osintEmail" placeholder="Email">
+  <button onclick="emailOSINT()">Email OSINT</button>
+
+  <input id="osintDomain" placeholder="example.com">
+  <button onclick="domainOSINT()">Domain OSINT</button>
+
+  <input id="osintImage" placeholder="Image URL">
+  <button onclick="imageOSINT()">Image OSINT</button>
+
+  <input id="osintIP" placeholder="8.8.8.8">
+  <button onclick="ipOSINT()">IP OSINT</button>
+
+  <button onclick="workflow()">Generate OSINT Workflow</button>
+  <pre id="workflow"></pre>
+
+  <p class="note">Uses only public data. No info stored.</p>
+</div>
+
+<!-- HACKER MODE -->
+<div id="hacker" class="tab hidden">
+  <h2>💻 Hacker Terminal</h2>
+  <button onclick="terminal()">Run Scan</button>
+  <pre id="terminal"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
